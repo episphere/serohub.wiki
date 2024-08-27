@@ -1,4 +1,4 @@
-The original material at [covid19serohub.nih.gov](https://covid19serohub.nih.gov/) was divided in three views - Overall, Age, Sex and Race/Ethnicity. These 4 views are reproduced below as page snapshots. See Architecture for the explanation of why preserving this material as a self-contained GitHub repository
+The original material at [covid19serohub.nih.gov](https://covid19serohub.nih.gov/) was divided in three views - Overall, Age, Sex and Race/Ethnicity. These 4 views are reproduced below as page snapshots. See Architecture for the explanation of why preserving this material as a self-contained GitHub repository.
 
 <hr>
 
